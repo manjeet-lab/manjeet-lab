@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Manjeet Gupta, aspiring Data Analyst: Business Intelligence and Data Science" />
+# Manjeet Gupta
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=D99A1E&center=true&vCenter=true&width=420&lines=Aspiring+Data+Analyst;Business+Intelligence;Data+Science;Finding+signal+in+the+noise" alt="Aspiring Data Analyst: Business Intelligence and Data Science" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-F5B942?style=for-the-badge&labelColor=0B1220)](https://manjeetgupta.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2DD4BF?style=for-the-badge&labelColor=0B1220)](https://www.linkedin.com/in/manjeet-gupta-731409296/)
@@ -117,8 +117,8 @@ I’m an AI & ML student who enjoys turning raw datasets into useful answers: cl
 
 <div align="center">
 
-<img src="./profile/stats.svg" width="420" alt="GitHub statistics for manjeet-lab" />
-<img src="./profile/languages.svg" width="420" alt="Most used languages for manjeet-lab" />
+<img src="https://github-stats-extended.vercel.app/api?username=manjeet-lab&show_icons=true&hide_rank=true&hide_border=true&bg_color=0B1220&title_color=F5B942&text_color=C9D4E3&icon_color=2DD4BF" width="420" alt="GitHub statistics for manjeet-lab" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=manjeet-lab&layout=compact&langs_count=6&hide_border=true&bg_color=0B1220&title_color=F5B942&text_color=C9D4E3" width="420" alt="Most used languages for manjeet-lab" />
 
 <br/>
 
