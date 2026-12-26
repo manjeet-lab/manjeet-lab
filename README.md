@@ -78,103 +78,44 @@ I enjoy exploring datasets, discovering patterns, performing statistical analysi
 
 ---
 
-## 🚀 Featured Projects
 
-### 📊 Data Analytics Projects
+## 🚀 Featured Data Analytics Projects
 
 <table>
 <tr>
 <td width="50%">
 
-**1. Lending Club – Hypothesis Testing**
+### 📊 Lending Club – Hypothesis Testing
 
-Data cleaning, exploratory data analysis and statistical hypothesis testing on loan data.
+Statistical analysis to identify factors affecting loan interest rates.
 
+- Data Cleaning & EDA
 - Pearson Correlation
 - Welch's T-Test
 - One-Way ANOVA
-- Data-driven business insights
+- Statistical Insights
 
-[View Repository →](https://github.com/manjeet-lab/Lending-Club-Hypothesis-Testing)
-
-</td>
-<td width="50%">
-
-**2. Airbnb NYC – Data Analysis**
-
-End-to-end Airbnb NYC listings analysis using Python and Power BI.
-
-- Listing distribution
-- Pricing analysis
-- Host concentration
-- Neighbourhood insights
-
-[View Repository →](https://github.com/manjeet-lab/Airbnb-NYC-Data-Analysis)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**3. Job Market Trends & Skill Demand Analysis**
-
-Power BI project exploring India vs USA job markets.
-
-- Job demand and trends
-- Salary analysis
-- Company distribution
-- Power Query and DAX
-
-[View Repository →](https://github.com/manjeet-lab/Job-Market-Trends-and-Skill-Demand-Analysis-Using-Data-Analytics)
+[View Project →](https://github.com/manjeet-lab/Lending-Club-Hypothesis-Testing)
 
 </td>
 <td width="50%">
 
-**4. Fake News Detection**
+### 📈 Job Market Trends – Power BI Dashboard
 
-AI-powered news verification and authenticity analysis.
+Interactive dashboard analyzing job market trends across India and the USA.
 
-- Machine Learning
-- NLP
-- Cross-source verification
-- Explainable AI
+- 100K+ Job Postings
+- Data Modeling
+- DAX & Power Query
+- Salary Analysis
+- Job Demand & Skill Trends
 
-[View Repository →](https://github.com/manjeet-lab/Fake-News-Detection-AI-Powered-News-Verification-System)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**5. TruthLens AI**
-
-AI-powered content authenticity analysis using Google Gemini.
-
-- AI-based analysis
-- Linguistic reasoning
-- Computer vision
-
-[View Repository →](https://github.com/manjeet-lab/TruthLens-AI-Premium-AI-Content-Authenticity-Analyzer)
-
-</td>
-<td width="50%">
-
-**6. AI Recruiter Agent Hub**
-
-Multi-agent recruiter screening and career guidance pipeline.
-
-- Google ADK
-- Gemini
-- Model Context Protocol
-- AI-powered workflows
-
-[View Repository →](https://github.com/manjeet-lab/AI-Recruiter-Agent-Hub)
+[View Project →](https://github.com/manjeet-lab/Job-Market-Trends-and-Skill-Demand-Analysis-Using-Data-Analytics)
 
 </td>
 </tr>
 </table>
 
----
 
 ## 📈 GitHub Analytics
 
