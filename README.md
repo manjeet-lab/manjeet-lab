@@ -79,6 +79,7 @@ I enjoy exploring datasets, discovering patterns, performing statistical analysi
 ---
 
 
+
 ## 🚀 Featured Data Analytics Projects
 
 <table>
@@ -87,7 +88,7 @@ I enjoy exploring datasets, discovering patterns, performing statistical analysi
 
 ### 📊 Lending Club – Hypothesis Testing
 
-Statistical analysis to identify factors affecting loan interest rates.
+Analyzing factors affecting loan interest rates through statistical testing.
 
 - Data Cleaning & EDA
 - Pearson Correlation
@@ -102,7 +103,7 @@ Statistical analysis to identify factors affecting loan interest rates.
 
 ### 📈 Job Market Trends – Power BI Dashboard
 
-Interactive dashboard analyzing job market trends across India and the USA.
+Interactive dashboard exploring job market trends across India and the USA.
 
 - 100K+ Job Postings
 - Data Modeling
@@ -114,24 +115,46 @@ Interactive dashboard analyzing job market trends across India and the USA.
 
 </td>
 </tr>
+<tr>
+<td width="50%">
+
+### 🏠 Airbnb NYC – Data Analysis
+
+Exploratory analysis of New York City Airbnb listings using Python and Power BI.
+
+- 102K+ Listings
+- Data Cleaning & EDA
+- Pricing Analysis
+- Neighbourhood Analysis
+- Interactive Visualization
+
+[View Project →](https://github.com/manjeet-lab/Airbnb-NYC-Data-Analysis)
+
+</td>
+<td width="50%">
+
+</td>
+</tr>
 </table>
+
 
 
 ## 📈 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=manjeet-lab&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=manjeet-lab&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manjeet-lab&layout=compact&theme=midnight-purple&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=manjeet-lab&layout=compact&theme=midnight-purple&hide_border=true" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=manjeet-lab&theme=midnight-purple&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=manjeet-lab&theme=midnight-purple&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
 ---
+
 
 ## 🎯 Currently Learning
 
