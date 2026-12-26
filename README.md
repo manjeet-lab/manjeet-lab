@@ -1,188 +1,131 @@
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                 MANJEET GUPTA | PROFILE                -->
-<!-- ═══════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A102B,50:6C3BAA,100:A970FF&height=200&section=header&text=MANJEET%20GUPTA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20ANALYTICS%20%7C%20PYTHON%20%7C%20AI%2FML&descAlignY=60&descSize=16" width="100%"/>
-
-<a href="https://github.com/manjeet-lab">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=B58AFF&center=true&vCenter=true&width=650&lines=Turning+Raw+Data+into+Insights;Exploring+Data+Analytics+%26+Visualization;Learning+Python+%7C+SQL+%7C+Power+BI;Building+Data-Driven+Solutions" alt="Typing SVG"/>
-</a>
+<img src="./assets/header.svg" width="100%" alt="Manjeet Gupta, aspiring Data Analyst: Business Intelligence and Data Science" />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181027?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manjeet-lab)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6C3BAA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manjeet-gupta-731409296/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://manjeetgupta.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-F5B942?style=for-the-badge&labelColor=0B1220)](https://manjeetgupta.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2DD4BF?style=for-the-badge&labelColor=0B1220)](https://www.linkedin.com/in/manjeet-gupta-731409296/)
+[![GitHub](https://img.shields.io/badge/GitHub-manjeet--lab-8B9BB4?style=for-the-badge&logo=github&labelColor=0B1220)](https://github.com/manjeet-lab)
 
 </div>
 
----
+```sql
+SELECT  role_focus, education, approach
+FROM    analysts
+WHERE   name = 'Manjeet Gupta';
 
-## 👋 About Me
+-- role_focus : Data Analyst · Business Intelligence · Data Science
+-- education  : B.Sc. Artificial Intelligence & Machine Learning (Second Year)
+-- approach   : Understand the business problem first, then let the data inform the decision
+```
 
-Hi, I'm **Manjeet Gupta**, an Artificial Intelligence & Machine Learning student interested in Data Analytics and Machine Learning.
-
-I enjoy exploring datasets, discovering patterns, performing statistical analysis, and transforming raw data into meaningful business insights.
-
-- 🎓 Pursuing B.Sc. in Artificial Intelligence & Machine Learning.
-- 📊 Interested in Data Analytics, Business Intelligence & Data Science.
-- 🐍 Working with Python for data analysis and manipulation.
-- 🗄️ Learning SQL, database querying and analytical techniques.
-- 📈 Building interactive dashboards using Power BI.
-- ☁️ Exploring AWS and cloud-based data solutions.
-- 🤖 Exploring Machine Learning and AI-powered applications.
-
-**My goal:** To turn data into meaningful insights that support better decisions.
+I’m an AI & ML student who enjoys turning raw datasets into useful answers: cleaning and exploring data, testing hypotheses, querying with SQL and building interactive dashboards.
 
 ---
 
-## 🛠️ Tech Stack
+## 📌 Featured Data Analytics Projects
 
-### Programming & Query Languages
+### 01 · [Lending Club: Hypothesis Testing](https://github.com/manjeet-lab/Lending-Club-Hypothesis-Testing)
 
-<p>
-<img src="https://img.shields.io/badge/Python-6C3BAA?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-8B5CF6?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
+> **Question:** Which factors affect loan interest rates?
 
-### Data Analytics & Visualization
+**Data:** 2,500 initial records · 14 columns
 
-<p>
-<img src="https://img.shields.io/badge/Pandas-6C3BAA?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-8B5CF6?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-6C3BAA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Seaborn-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Power%20BI-6C3BAA?style=for-the-badge&logo=powerbi&logoColor=white"/>
-</p>
+**Method:** Data cleaning → missing value treatment → outlier detection → EDA → Pearson correlation → Welch’s t-test → one-way ANOVA → business insights
 
-### Databases & Cloud
+[![View analysis](https://img.shields.io/badge/View_analysis-→-F5B942?style=flat-square&labelColor=0B1220)](https://github.com/manjeet-lab/Lending-Club-Hypothesis-Testing)
 
-<p>
-<img src="https://img.shields.io/badge/PostgreSQL-6C3BAA?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-8B5CF6?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-6C3BAA?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-8B5CF6?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
-</p>
+### 02 · [Job Market Trends & Skill Demand](https://github.com/manjeet-lab/Job-Market-Trends-and-Skill-Demand-Analysis-Using-Data-Analytics)
 
-### Tools & Technologies
+> **Question:** How do job demand, skills and salaries compare across India and the USA?
 
-<p>
-<img src="https://img.shields.io/badge/Jupyter-6C3BAA?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-8B5CF6?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-6C3BAA?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--learn-8B5CF6?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-</p>
+**Data:** ~100,009 job postings
+
+**Method:** Power Query → data modeling → DAX measures → interactive Power BI dashboards covering fresher vs. experienced roles, salaries and skill trends
+
+[![View dashboard project](https://img.shields.io/badge/View_dashboard_project-→-2DD4BF?style=flat-square&labelColor=0B1220)](https://github.com/manjeet-lab/Job-Market-Trends-and-Skill-Demand-Analysis-Using-Data-Analytics)
+
+### 03 · [Airbnb NYC: Data Analysis](https://github.com/manjeet-lab/Airbnb-NYC-Data-Analysis)
+
+> **Question:** What do New York City listings reveal about pricing, neighbourhoods and hosts?
+
+**Data:** ~102,058 Airbnb listings
+
+**Method:** Python and Pandas cleaning → EDA → pricing, neighbourhood, host and listing analysis → Power BI visualization
+
+[![View analysis](https://img.shields.io/badge/View_analysis-→-F5B942?style=flat-square&labelColor=0B1220)](https://github.com/manjeet-lab/Airbnb-NYC-Data-Analysis)
 
 ---
 
+## 🧰 Toolkit
 
+**Query & Code**<br/>
+![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=F5B942)
+![SQL](https://img.shields.io/badge/SQL-0B1220?style=for-the-badge)
 
-## 🚀 Featured Data Analytics Projects
+**Analyze**<br/>
+![Pandas](https://img.shields.io/badge/Pandas-0B1220?style=for-the-badge&logo=pandas&logoColor=2DD4BF)
+![NumPy](https://img.shields.io/badge/NumPy-0B1220?style=for-the-badge&logo=numpy&logoColor=2DD4BF)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0B1220?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-0B1220?style=for-the-badge)
 
-<table>
-<tr>
-<td width="50%">
+**Visualize**<br/>
+![Power BI](https://img.shields.io/badge/📊_Power_BI-0B1220?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-0B1220?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query-0B1220?style=for-the-badge)
 
-### 📊 Lending Club – Hypothesis Testing
+**Store**<br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=F5B942)
+![MySQL](https://img.shields.io/badge/MySQL-0B1220?style=for-the-badge&logo=mysql&logoColor=F5B942)
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-0B1220?style=for-the-badge)
 
-Analyzing factors affecting loan interest rates through statistical testing.
+**Test**<br/>
+![Hypothesis Testing](https://img.shields.io/badge/Hypothesis_Testing-162238?style=flat-square)
+![Z-Test](https://img.shields.io/badge/Z--Test-162238?style=flat-square)
+![T-Test](https://img.shields.io/badge/T--Test-162238?style=flat-square)
+![Chi-Square](https://img.shields.io/badge/Chi--Square-162238?style=flat-square)
+![ANOVA](https://img.shields.io/badge/ANOVA-162238?style=flat-square)
+![Pearson Correlation](https://img.shields.io/badge/Pearson_Correlation-162238?style=flat-square)
+![A/B Testing](https://img.shields.io/badge/A%2FB_Testing-162238?style=flat-square)
 
-- Data Cleaning & EDA
-- Pearson Correlation
-- Welch's T-Test
-- One-Way ANOVA
-- Statistical Insights
+**Ship & Explore**<br/>
+![AWS](https://img.shields.io/badge/AWS-0B1220?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-0B1220?style=for-the-badge&logo=jupyter&logoColor=2DD4BF)
+![Git](https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=2DD4BF)
+![GitHub](https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=2DD4BF)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0B1220?style=for-the-badge&logo=scikitlearn&logoColor=2DD4BF)
 
-[View Project →](https://github.com/manjeet-lab/Lending-Club-Hypothesis-Testing)
+---
 
-</td>
-<td width="50%">
+## 📈 Learning Roadmap
 
-### 📈 Job Market Trends – Power BI Dashboard
+| Track | Current focus |
+|:--|:--|
+| **Query** | Advanced SQL and query optimization |
+| **Analyze** | Python for data analysis |
+| **Visualize** | Advanced Power BI and DAX |
+| **Validate** | Statistical analysis and A/B testing |
+| **Scale** | AWS cloud analytics |
+| **Predict** | Machine learning |
 
-Interactive dashboard exploring job market trends across India and the USA.
+**Also exploring:** AI · NLP · Generative AI · AI-powered applications
 
-- 100K+ Job Postings
-- Data Modeling
-- DAX & Power Query
-- Salary Analysis
-- Job Demand & Skill Trends
+---
 
-[View Project →](https://github.com/manjeet-lab/Job-Market-Trends-and-Skill-Demand-Analysis-Using-Data-Analytics)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🏠 Airbnb NYC – Data Analysis
-
-Exploratory analysis of New York City Airbnb listings using Python and Power BI.
-
-- 102K+ Listings
-- Data Cleaning & EDA
-- Pricing Analysis
-- Neighbourhood Analysis
-- Interactive Visualization
-
-[View Project →](https://github.com/manjeet-lab/Airbnb-NYC-Data-Analysis)
-
-</td>
-<td width="50%">
-
-</td>
-</tr>
-</table>
-
-
-
-## 📈 GitHub Analytics
+## 🔎 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=manjeet-lab&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
+<img src="./profile/stats.svg" width="420" alt="GitHub statistics for manjeet-lab" />
+<img src="./profile/languages.svg" width="420" alt="Most used languages for manjeet-lab" />
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=manjeet-lab&layout=compact&theme=midnight-purple&hide_border=true" alt="Top Languages"/>
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=manjeet-lab&hide_border=true&background=0B1220&ring=F5B942&fire=F5B942&currStreakLabel=F5B942&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=2DD4BF&dates=8B9BB4" width="420" alt="Contribution streak for manjeet-lab" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=manjeet-lab&theme=midnight-purple&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
----
-
-
-## 🎯 Currently Learning
-
-- Advanced SQL – CTEs, Window Functions & Query Optimization
-- Python – Data Manipulation & Statistical Analysis
-- Power BI – DAX, Data Modeling & Dashboard Development
-- Statistics – Hypothesis Testing & A/B Testing
-- Cloud Analytics – AWS Data Services
-- Machine Learning – Predictive Analytics
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with people working in Data Analytics, Business Intelligence, Data Science and AI/ML.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-6C3BAA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manjeet-gupta-731409296/)
-
-[![Portfolio](https://img.shields.io/badge/Explore%20My%20Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://manjeetgupta.vercel.app/)
-
-[![GitHub](https://img.shields.io/badge/Explore%20My%20Repositories-6C3BAA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manjeet-lab?tab=repositories)
-
-<br/>
-
-**Thanks for visiting my profile!**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A102B,50:6C3BAA,100:A970FF&height=100&section=footer" width="100%"/>
+**Have a dataset with a question behind it? [Let’s connect.](https://www.linkedin.com/in/manjeet-gupta-731409296/)**
 
 </div>
