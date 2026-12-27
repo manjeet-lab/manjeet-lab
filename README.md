@@ -80,62 +80,91 @@ I enjoy exploring datasets, discovering patterns, performing statistical analysi
 
 
 
-## 🚀 Featured Data Analytics Projects
 
-<table>
+## 📌 Featured Data Analytics Projects
+
+<table width="100%">
 <tr>
-<td width="50%">
+<td>
 
-### 📊 Lending Club – Hypothesis Testing
+<h3>🏦 01 · <a href="https://github.com/manjeet-lab/Lending-Club-Hypothesis-Testing">Lending Club: Hypothesis Testing</a></h3>
 
-Analyzing factors affecting loan interest rates through statistical testing.
+<img src="https://img.shields.io/badge/Statistics-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/EDA-A78BFA?style=flat-square"/>
+<img src="https://img.shields.io/badge/Hypothesis_Testing-6C3BAA?style=flat-square"/>
 
-- Data Cleaning & EDA
-- Pearson Correlation
-- Welch's T-Test
-- One-Way ANOVA
-- Statistical Insights
+<br/><br/>
 
-[View Project →](https://github.com/manjeet-lab/Lending-Club-Hypothesis-Testing)
+🎯 **Objective:** Which factors affect loan interest rates?
 
-</td>
-<td width="50%">
+📦 **Data:** 2,500 initial records · 14 columns
 
-### 📈 Job Market Trends – Power BI Dashboard
+⚙️ **Method:** Data cleaning → Missing value treatment → Outlier detection → EDA → Pearson correlation → Welch's t-test → One-way ANOVA → Business insights
 
-Interactive dashboard exploring job market trends across India and the USA.
+<br/>
 
-- 100K+ Job Postings
-- Data Modeling
-- DAX & Power Query
-- Salary Analysis
-- Job Demand & Skill Trends
-
-[View Project →](https://github.com/manjeet-lab/Job-Market-Trends-and-Skill-Demand-Analysis-Using-Data-Analytics)
+<a href="https://github.com/manjeet-lab/Lending-Club-Hypothesis-Testing">
+<img src="https://img.shields.io/badge/OPEN_REPOSITORY-1A102B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
+
 <tr>
-<td width="50%">
+<td>
 
-### 🏠 Airbnb NYC – Data Analysis
+<h3>💼 02 · <a href="https://github.com/manjeet-lab/Job-Market-Trends-and-Skill-Demand-Analysis-Using-Data-Analytics">Job Market Trends & Skill Demand</a></h3>
 
-Exploratory analysis of New York City Airbnb listings using Python and Power BI.
+<img src="https://img.shields.io/badge/Power_BI-6C3BAA?style=flat-square"/>
+<img src="https://img.shields.io/badge/DAX-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Power_Query-A78BFA?style=flat-square"/>
 
-- 102K+ Listings
-- Data Cleaning & EDA
-- Pricing Analysis
-- Neighbourhood Analysis
-- Interactive Visualization
+<br/><br/>
 
-[View Project →](https://github.com/manjeet-lab/Airbnb-NYC-Data-Analysis)
+🎯 **Objective:** How do job demand, skills and salaries compare across India and the USA?
+
+📦 **Data:** ~100,009 job postings
+
+⚙️ **Method:** Power Query → Data modeling → DAX measures → Salary analysis → Job demand analysis → Interactive Power BI dashboards
+
+<br/>
+
+<a href="https://github.com/manjeet-lab/Job-Market-Trends-and-Skill-Demand-Analysis-Using-Data-Analytics">
+<img src="https://img.shields.io/badge/OPEN_REPOSITORY-1A102B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
-<td width="50%">
+</tr>
+
+<tr>
+<td>
+
+<h3>🏠 03 · <a href="https://github.com/manjeet-lab/Airbnb-NYC-Data-Analysis">Airbnb NYC: Data Analysis</a></h3>
+
+<img src="https://img.shields.io/badge/Python-6C3BAA?style=flat-square"/>
+<img src="https://img.shields.io/badge/Pandas-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Power_BI-A78BFA?style=flat-square"/>
+<img src="https://img.shields.io/badge/EDA-6C3BAA?style=flat-square"/>
+
+<br/><br/>
+
+🎯 **Objective:** What factors influence Airbnb listing prices and distribution across NYC neighbourhoods?
+
+📦 **Data:** ~102,058 Airbnb listings
+
+⚙️ **Method:** Data cleaning → Missing value treatment → Exploratory data analysis → Neighbourhood analysis → Pricing analysis → Power BI visualization
+
+<br/>
+
+<a href="https://github.com/manjeet-lab/Airbnb-NYC-Data-Analysis">
+<img src="https://img.shields.io/badge/OPEN_REPOSITORY-1A102B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
 </table>
+
+---
 
 
 
